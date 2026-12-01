@@ -4,3 +4,4 @@ langchain-tavily
 langgraph
 python-dotenv
 requests
+streamlit
