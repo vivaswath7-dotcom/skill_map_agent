@@ -1,0 +1,6 @@
+langchain>=1.2.0
+langchain-google-genai
+langchain-tavily
+langgraph
+python-dotenv
+requests
